@@ -1,4 +1,4 @@
-const API = 'http://localhost:5000/api';
+const API = 'https://svapu8wyikhn-production-5rog4si3.europe-west1.suga.run/api';
 async function req(method, path, body) {
   let r;
   try {
